@@ -1,0 +1,3 @@
+# Este proyecto utiliza únicamente la biblioteca estándar de Python (Python 3.10+):
+# csv, statistics, argparse, pathlib, dataclasses, collections y unittest.
+# No requiere dependencias externas de terceros.
